@@ -93,6 +93,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 | [**themakR**](https://github.com/CTTIR/themakR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889968.svg)](https://doi.org/10.5281/zenodo.21889968) ⧗ | Shared pkgdown template giving the CTTIR package suite a unified look — Hugo Coder palette with a light/dark toggle |
 | [**cttiR**](https://github.com/CTTIR/cttiR) | ●○○ | — | Structured research-project creation, versioned workflow selection and reproducible analysis scaffolding; development software with explicit validation gates. |
 | [**qupflowR**](https://github.com/CTTIR/qupflowR) | ●○○ | — | Experimental R foundations for a planned QuPath interface: protocol helpers, synthetic contract fixtures and pinned external-method execution. Live bridge, interactive app and workflow engine remain planned. |
+| [**reviewStudioR**](https://github.com/CTTIR/reviewStudioR) | ●○○ | — | R client and Shiny workbench for traceable classical and recursive evidence reviews, with versioned snapshots and source-linked decisions. |
 
 Install implemented CTTIR R packages from their repositories (check each README for requirements):
 
