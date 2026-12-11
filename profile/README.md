@@ -297,7 +297,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <tr>
   <td width="230" nowrap><a href="https://github.com/CTTIR/qviewparsR"><strong>qviewparsR</strong></a></td>
   <td width="70" nowrap align="center">●●●</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21395352" title="Zenodo DOI: 10.5281/zenodo.21395352">Zenodo</a>&nbsp;·&nbsp;<a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR">CRAN</a></td>
+  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21395352" title="Zenodo DOI: 10.5281/zenodo.21395352"><img alt="Zenodo DOI: 10.5281/zenodo.21395352" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg" width="193" /></a><br /><a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR"><img alt="CRAN DOI: 10.32614/CRAN.package.qviewparsR" src="https://zenodo.org/badge/DOI/10.32614/CRAN.package.qviewparsR.svg" width="193" /></a></td>
   <td width="316">Pure-R parser for binary .Q-View files from chemiluminescent multiplex ELISA imaging.</td>
 </tr>
 </tbody>
