@@ -9,9 +9,10 @@ package and has no application server to deploy.
 `profile/README.md` is displayed on the public CTTIR organisation page. Its
 repository directory is reconciled with the
 [website catalogue](https://github.com/CTTIR/website/blob/main/data/software.yaml):
-59 public CTTIR repositories as of 11 December 2026, plus the external lstparsR
-companion. When visibility or repository names change, update both directories
-and keep private repositories out of the public profile.
+public software and learning resources, plus the external lstparsR companion.
+Infrastructure repositories are omitted from the public directory. When visibility
+or repository names change, update both directories and keep private repositories
+out of the public profile.
 
 ## Use in an R package
 

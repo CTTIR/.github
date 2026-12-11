@@ -4,7 +4,7 @@
 
 **Reproducible computational tools, analyses, and teaching resources for trauma and tissue injury research.**
 
-[Website](https://cttir.github.io/website/) · [Tutorials](https://github.com/CTTIR/tutorials) · [Courses](https://github.com/CTTIR/courses) · [Resources](https://github.com/CTTIR/ressources)
+[Website](https://cttir.github.io/website/) · [R Tutorials](https://github.com/CTTIR/tutorials) · [R Courses](https://github.com/CTTIR/courses) · [Resources](https://github.com/CTTIR/ressources)
 
 </div>
 
@@ -19,7 +19,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 
 > CTTIR R packages, grouped by theme, plus the externally maintained `lstparsR` companion.
 >
-> All 59 public CTTIR repositories are listed below; visibility checked on 11 December 2026.
+> Public software and learning resources; repository visibility checked on 11 December 2026.
 > Repository visibility does not establish a stable release, clinical validity or production readiness.
 >
 > **Status** &nbsp; ●●● published &nbsp;·&nbsp; ●●○ usable &nbsp;·&nbsp; ●○○ draft &nbsp;·&nbsp; ○○○ idea
@@ -121,11 +121,8 @@ remotes::install_github("CTTIR/<package>")
 | Application | Status | DOI | Description |
 |---|:---:|:---:|---|
 | [**brainwritR**](https://github.com/CTTIR/brainwritR) | ●●○ | — | Development R/Shiny application for classroom brainwriting, with timed rounds, QR-code participation, SQLite persistence, mobile reconnect support and German, English and French interfaces. |
-| [**pwa-quest**](https://github.com/CTTIR/pwa-quest) | ●●○ | -na- | Offline-first Progressive Web App for collecting questionnaire responses in research and field settings — exports sessions as QR codes or CSV / XLSX / TXT / XML |
 | [**shinylaunchR**](https://github.com/CTTIR/shinylaunchR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg)](https://doi.org/10.5281/zenodo.21889984) ⧗ | Desktop launchpad for package apps, staged Shiny source apps and hosted HTTPS URLs; published 0.1.0 release, with 0.2.0-rc.1 currently an unpublished release candidate |
 | [**delphyR**](https://github.com/CTTIR/delphyR) | ●○○ | — | Delphi-study platform with R analysis packages, a multilingual Shiny interface and PostgreSQL workflows; synthetic development examples, not a production deployment. |
-| [**researchD**](https://github.com/CTTIR/researchD) | ●○○ | — | Self-hosted academic literature and signal surveillance server, with an R pipeline, browser dashboard, scheduled searches and a token-authenticated API. |
-| [**pwa-container**](https://github.com/CTTIR/pwa-container) | ●○○ | — | Self-hosted container for survey PWAs and other web apps, with one subdomain per app, offline-tolerant collection, protected results and administration. |
 
 ---
 
@@ -147,12 +144,12 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 
 ## Tutorials & Courses
 
-| Repository | Description |
+| Resource | Description |
 |---|---|
-| [**courses**](https://github.com/CTTIR/courses) | Four-course biostatistics curriculum, from foundations and regression to study design and machine learning |
-| [**tutorials**](https://github.com/CTTIR/tutorials) | Hands-on tutorials accompanying our packages and methods |
-| [**clinical-data-science-in-r-course**](https://github.com/CTTIR/clinical-data-science-in-r-course) | Eight workshops on clinical data science and translational trauma research, with R labs on synthetic data |
-| [**equilibria**](https://github.com/CTTIR/equilibria) | Four courses on game theory, decision-making, simulation and statistical learning in R |
+| [**R Courses**](https://github.com/CTTIR/courses) | Four-course biostatistics curriculum, from foundations and regression to study design and machine learning |
+| [**R Tutorials**](https://github.com/CTTIR/tutorials) | Hands-on tutorials accompanying our packages and methods |
+| [**Clinical Data Science**](https://github.com/CTTIR/clinical-data-science-in-r-course) | Eight workshops on clinical data science and translational trauma research, with R labs on synthetic data |
+| [**Game Theory in R**](https://github.com/CTTIR/equilibria) | Four courses on game theory, decision-making, simulation and statistical learning in R |
 
 ---
 
@@ -172,16 +169,6 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 | Repository | Description |
 |---|---|
 | [**ressources**](https://github.com/CTTIR/ressources) | Shared assets, references, and supporting material used across CTTIR projects |
-
----
-
-## Infrastructure
-
-| Repository | Current status |
-|---|---|
-| [**cttiR-model**](https://github.com/CTTIR/cttiR-model) | Experimental CPU-first tooling for versioned research resources, local services and evaluation; training and release remain deferred. |
-| [**.github**](https://github.com/CTTIR/.github) | Organisation profile, contribution guidance and shared R package CI workflows |
-| [**cttir.r-universe.dev**](https://github.com/CTTIR/cttir.r-universe.dev) | Package-registry configuration for CTTIR r-universe builds; consult the registry for current package and build availability. |
 
 ---
 
