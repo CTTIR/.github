@@ -109,6 +109,12 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
   <td width="302">Longitudinal MRI and CT analysis for spinal-cord injury research.</td>
 </tr>
 <tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/sonographR"><strong>sonographR</strong></a></td>
+  <td width="70" nowrap align="center">●●○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Ultrasound collection, calibrated DICOM measurements, Doppler analysis and spatial 3D reconstruction. <a href="https://cttir.github.io/sonographR/">Guides and examples</a>.</td>
+</tr>
+<tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/tbimagR"><strong>tbimagR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
   <td width="280" nowrap align="center">—</td>
