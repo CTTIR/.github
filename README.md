@@ -4,6 +4,15 @@ This repository supplies the organisation profile, contribution and security
 guidance, house linters, and reusable R package workflows. It is not an R
 package and has no application server to deploy.
 
+## Organisation profile
+
+`profile/README.md` is displayed on the public CTTIR organisation page. Its
+repository directory is reconciled with the
+[website catalogue](https://github.com/CTTIR/website/blob/main/data/software.yaml):
+59 public CTTIR repositories as of 11 December 2026, plus the external lstparsR
+companion. When visibility or repository names change, update both directories
+and keep private repositories out of the public profile.
+
 ## Use in an R package
 
 Create `.github/workflows/check.yaml` in a repository containing a valid

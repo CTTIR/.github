@@ -19,14 +19,14 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 
 > CTTIR R packages, grouped by theme, plus the externally maintained `lstparsR` companion.
 >
-> Public repository coverage checked on 14 October 2026. Repository visibility
-> does not establish a stable release, clinical validity or production readiness.
+> All 59 public CTTIR repositories are listed below; visibility checked on 11 December 2026.
+> Repository visibility does not establish a stable release, clinical validity or production readiness.
 >
 > **Status** &nbsp; ●●● published &nbsp;·&nbsp; ●●○ usable &nbsp;·&nbsp; ●○○ draft &nbsp;·&nbsp; ○○○ idea
 >
 > **DOI** &nbsp; ⧗ previously reserved identifier; registration remains unverified.
 
-### Imaging & Microscopy
+### Imaging, Microscopy & Movement
 
 | Package | Status | DOI | Description |
 |---|:---:|:---:|---|
@@ -38,6 +38,10 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 | [**phenoscapR**](https://github.com/CTTIR/phenoscapR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889952.svg)](https://doi.org/10.5281/zenodo.21889952) ⧗ | Reading, QC, phenotyping, spatial statistics, and visualisation of single-cell spatial biology data from multiplexed imaging |
 | [**scimagR**](https://github.com/CTTIR/scimagR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg)](https://doi.org/10.5281/zenodo.21889958) ⧗ | End-to-end pipeline for longitudinal MRI/CT analysis in spinal-cord injury research (wraps Spinal Cord Toolbox, dcm2niix) |
 | [**segmantR**](https://github.com/CTTIR/segmantR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889962.svg)](https://doi.org/10.5281/zenodo.21889962) ⧗ | Cell segmentation and annotation for histology and multiplexed tissue imaging with human-in-the-loop training (classical + Cellpose/StarDist/Mesmer) |
+| [**phenoloom**](https://github.com/CTTIR/phenoloom) | ●●○ | — | Suite package for CTTIR spatial biology, bringing together segmantR, cellspecR, gatekeepR and phenoscapR. |
+| [**tbimagR**](https://github.com/CTTIR/tbimagR) | ●●○ | — | CT and MRI analysis in traumatic brain injury research and teaching: CT scores, haematoma volume, midline shift, skull stripping, registration of follow-up scans with lesion change maps, reader agreement, DICOM tools and synthetic head CT phantoms. |
+| [**thoraximagR**](https://github.com/CTTIR/thoraximagR) | ●○○ | — | Research and teaching tools for thoracic injury analysis: chest CT measurements, lung aeration, injury volumes, rib fracture patterns, published scores and synthetic CT examples. |
+| [**gaitR**](https://github.com/CTTIR/gaitR) | ●○○ | — | Experimental clinical gait analysis in R: motion-capture and pose-estimation import, gait events and cycles, joint curves, force plates, spatiotemporal measures and interactive 3D inspection. |
 
 ### Spectral & Hyperspectral
 
@@ -49,6 +53,8 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 | [**hyperspectR**](https://github.com/CTTIR/hyperspectR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889940.svg)](https://doi.org/10.5281/zenodo.21889940) ⧗ | Complete pipeline for biomedical hyperspectral imaging — from raw camera data to clinical tissue oxygenation maps |
 | [**libscanR**](https://github.com/CTTIR/libscanR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889942.svg)](https://doi.org/10.5281/zenodo.21889942) ⧗ | Vendor-agnostic analysis and visualisation of Laser-Induced Breakdown Spectroscopy (LIBS) data, with a biomedical-tissue focus |
 | [**tivis.r**](https://github.com/CTTIR/tivis.r) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889970.svg)](https://doi.org/10.5281/zenodo.21889970) ⧗ | Pure-R reader for Diaspective Vision TIVITA recordings — no vendor SDK required; companion to `cuvis.r` |
+| [**hyperloom**](https://github.com/CTTIR/hyperloom) | ●●○ | — | Suite package for CTTIR hyperspectral imaging, bringing together hyperspectR, hyperspectaculR, cuvis.r and tivis.r. |
+| [**hypermodR**](https://github.com/CTTIR/hypermodR) | ●○○ | — | Hyperspectral modelling and validation — proposed interpretable and black-box workflows, image and video interoperability, optional model backends and a Shiny workbench. |
 
 ### Omics & Transcriptomics
 
@@ -56,12 +62,11 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 |---|:---:|:---:|---|
 | [**bambamR**](https://github.com/CTTIR/bambamR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889924.svg)](https://doi.org/10.5281/zenodo.21889924) ⧗ | Streamlined RNA-seq analysis pipelines — from count matrices to publication-ready results |
 
-### Clinical & Molecular Pathology
+### Molecular Pathology
 
 | Package | Status | DOI | Description |
 |---|:---:|:---:|---|
 | [**molpathR**](https://github.com/CTTIR/molpathR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889946.svg)](https://doi.org/10.5281/zenodo.21889946) ⧗ | Unified molecular-pathology platform — parses NGS files (VCF, BAM, FASTQ) plus XML/PDF reports and clinical data |
-| [**zhncommandR**](https://github.com/CTTIR/zhncommandR) | ●●○ | -na- | Auditor live-evaluation dashboard for haematological oncology cohorts — quality/coverage indicators, OPS-coded complex-therapy and diagnostics counts, Kaplan–Meier, oncoprint, and cytogenetics summaries in an interactive Shiny app |
 
 ### Parsers & Data I/O
 
@@ -71,18 +76,17 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 | [**lstparsR**](https://github.com/Clinical-Pharmacy-Saarland-University/lstparsR) | ●●○ | -na- | Parser for NONMEM `.lst` output files — extracts THETA / OMEGA / SIGMA estimates into tidy data frames for population PK/PD analysis |
 | [**pressR**](https://github.com/CTTIR/pressR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889954.svg)](https://doi.org/10.5281/zenodo.21889954) ⧗ | Parsing, analysis, and visualisation of capacitive pressure-distribution data (insoles, saddles, seating, pedography) |
 | [**qviewparsR**](https://github.com/CTTIR/qviewparsR) | ●●● | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg)](https://doi.org/10.5281/zenodo.21395352) | Pure-R parser for the binary `.Q-View` project format used in chemiluminescent multiplex ELISA plate imaging |
-| [**researchR**](https://github.com/CTTIR/researchR) | ●○○ | — | R client for literature and signal surveillance through a separately deployed researchd server; retrieves records and manages surveillance questions. |
 
 ### Methods & Analytics
 
 | Package | Status | DOI | Description |
 |---|:---:|:---:|---|
-| [**dynasimR**](https://github.com/CTTIR/dynasimR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889932.svg)](https://doi.org/10.5281/zenodo.21889932) ⧗ | Domain-neutral analysis and visualisation layer for discrete-event, agent-based, and node-actor simulation outputs |
 | [**scimapR**](https://github.com/CTTIR/scimapR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889960.svg)](https://doi.org/10.5281/zenodo.21889960) ⧗ | Reproducible, question-driven, embedding-aware science mapping — bibliometric and scientometric analysis toolkit |
 | [**songR**](https://github.com/CTTIR/songR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889964.svg)](https://doi.org/10.5281/zenodo.21889964) ⧗ | Native R/C++ implementation of SONG (Self-Organizing Nebulous Growths) for nonlinear dimensionality reduction |
 | [**inferguidR**](https://github.com/CTTIR/inferguidR) | ●○○ | — | Guided inference, power analysis and diagnostic accuracy, with explicit assumptions, typed results, reproducible exports and a Shiny workbench. |
-| [**sandtablR**](https://github.com/CTTIR/sandtablR) | ●○○ | — | Synthetic patient-flow simulation, decision-path analysis and model comparison, with an interactive Shiny workbench. |
-| [**shieldR**](https://github.com/CTTIR/shieldR) | ●○○ | — | Abstract logistics-chain simulation with time-varying item specifications and dynamic disruptions, with reproducible policy comparisons and a Shiny workbench. |
+| [**infercalcR**](https://github.com/CTTIR/infercalcR) | ●○○ | — | Explicit statistical procedures, descriptive summaries and diagnostic calculations behind one result contract, the computational core of the inference packages. |
+| [**infereportR**](https://github.com/CTTIR/infereportR) | ●○○ | — | Tables, manuscript-ready text and ggplot annotations from finalized statistical results, without recomputing the inference. |
+| [**sorenR**](https://github.com/CTTIR/sorenR) | ●○○ | — | Experimental self-organising representations with bounded updates. |
 
 ### Reproducibility & Tooling
 
@@ -110,7 +114,7 @@ remotes::install_github("CTTIR/<package>")
 ## Applications
 
 > Standalone apps and tools that complement the R package suite.
-> inferguidR, sandtablR and shieldR also provide Shiny workbenches inside their packages.
+> inferguidR and revstudR also provide Shiny workbenches inside their packages.
 >
 > **Status** &nbsp; ●●● published &nbsp;·&nbsp; ●●○ usable &nbsp;·&nbsp; ●○○ draft &nbsp;·&nbsp; ○○○ idea
 
@@ -120,7 +124,8 @@ remotes::install_github("CTTIR/<package>")
 | [**pwa-quest**](https://github.com/CTTIR/pwa-quest) | ●●○ | -na- | Offline-first Progressive Web App for collecting questionnaire responses in research and field settings — exports sessions as QR codes or CSV / XLSX / TXT / XML |
 | [**shinylaunchR**](https://github.com/CTTIR/shinylaunchR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg)](https://doi.org/10.5281/zenodo.21889984) ⧗ | Desktop launchpad for package apps, staged Shiny source apps and hosted HTTPS URLs; published 0.1.0 release, with 0.2.0-rc.1 currently an unpublished release candidate |
 | [**delphyR**](https://github.com/CTTIR/delphyR) | ●○○ | — | Delphi-study platform with R analysis packages, a multilingual Shiny interface and PostgreSQL workflows; synthetic development examples, not a production deployment. |
-| [**researchd**](https://github.com/CTTIR/researchd) | ●○○ | — | Self-hosted academic literature and signal surveillance server, with an R pipeline, browser dashboard, token-authenticated API and researchR client. |
+| [**researchD**](https://github.com/CTTIR/researchD) | ●○○ | — | Self-hosted academic literature and signal surveillance server, with an R pipeline, browser dashboard, scheduled searches and a token-authenticated API. |
+| [**pwa-container**](https://github.com/CTTIR/pwa-container) | ●○○ | — | Self-hosted container for survey PWAs and other web apps, with one subdomain per app, offline-tolerant collection, protected results and administration. |
 
 ---
 
@@ -146,6 +151,19 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 |---|---|
 | [**courses**](https://github.com/CTTIR/courses) | Four-course biostatistics curriculum, from foundations and regression to study design and machine learning |
 | [**tutorials**](https://github.com/CTTIR/tutorials) | Hands-on tutorials accompanying our packages and methods |
+| [**clinical-data-science-in-r-course**](https://github.com/CTTIR/clinical-data-science-in-r-course) | Eight workshops on clinical data science and translational trauma research, with R labs on synthetic data |
+| [**equilibria**](https://github.com/CTTIR/equilibria) | Four courses on game theory, decision-making, simulation and statistical learning in R |
+
+---
+
+## Books
+
+| Repository | Description |
+|---|---|
+| [**methods-in-r**](https://github.com/CTTIR/methods-in-r) | Open book for biomedical authors and peer reviewers, covering common methods with R code, diagnostics and reviewer-facing red flags. |
+| [**clinical-data-science-in-r**](https://github.com/CTTIR/clinical-data-science-in-r) | Open textbook on methods in clinical AI and translational trauma research, with 28 chapters from the clinical question to model evaluation, imaging, simulation and ethics, and R labs on synthetic data. |
+| [**scientometrics-in-r**](https://github.com/CTTIR/scientometrics-in-r) | Open book on bibliometric data acquisition, indicators, network analysis, text mining and reproducible reporting in R. |
+| [**strategy-in-r**](https://github.com/CTTIR/strategy-in-r) | Open book on game theory, simulation and machine intelligence, implemented in R. |
 
 ---
 
@@ -157,13 +175,13 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 
 ---
 
-## Infrastructure & Planned Repositories
+## Infrastructure
 
 | Repository | Current status |
 |---|---|
 | [**cttiR-model**](https://github.com/CTTIR/cttiR-model) | Experimental CPU-first tooling for versioned research resources, local services and evaluation; training and release remain deferred. |
 | [**.github**](https://github.com/CTTIR/.github) | Organisation profile, contribution guidance and shared R package CI workflows |
-| [**cttir.r-universe.dev**](https://github.com/CTTIR/cttir.r-universe.dev) | Package-registry configuration listing qviewparsR, cuvis.r, tivis.r and hyperspectR for r-universe builds; consult the registry for current build availability |
+| [**cttir.r-universe.dev**](https://github.com/CTTIR/cttir.r-universe.dev) | Package-registry configuration for CTTIR r-universe builds; consult the registry for current package and build availability. |
 
 ---
 
@@ -175,7 +193,7 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 
 ## Contributing & Citation
 
-Check each repository for its licence and citation instructions. The new inferguidR, sandtablR, shieldR and researchd public editions use MIT; for R packages, `citation("package")` reports installed-version metadata. Record the exact version or revision used in an analysis.
+Check each repository for its licence and citation instructions. For R packages, `citation("package")` reports installed-version metadata. Record the exact version or revision used in an analysis.
 
 For questions, contributions, or collaboration enquiries, open an issue on the relevant repository.
 
