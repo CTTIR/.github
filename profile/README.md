@@ -26,7 +26,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 >
 > **DOI** &nbsp; ⧗ previously reserved identifier; registration remains unverified.
 
-### Imaging, Microscopy & Movement
+### Microscopy
 
 | Package | Status | DOI | Description |
 |---|:---:|:---:|---|
@@ -36,12 +36,28 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 | [**gatekeepR**](https://github.com/CTTIR/gatekeepR) | ●●○ | — | 1.0.0 release candidate for marker callability, thresholds, phenotype classification and Shiny review, with immutable snapshots and verifiable exports; preparation for first CRAN submission is ongoing. |
 | [**mssrscopR**](https://github.com/CTTIR/mssrscopR) | ●○○ | — | Experimental single-frame Mean-Shift Super-Resolution (MSSR) structure maps with explicit geometry, structural masks for measuring the original data, a fixture self-test and an interactive Shiny explorer; no benefit for any imaging application is established yet. |
 | [**phenoscapR**](https://github.com/CTTIR/phenoscapR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889952.svg)](https://doi.org/10.5281/zenodo.21889952) ⧗ | Reading, QC, phenotyping, spatial statistics, and visualisation of single-cell spatial biology data from multiplexed imaging |
-| [**scimagR**](https://github.com/CTTIR/scimagR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg)](https://doi.org/10.5281/zenodo.21889958) ⧗ | End-to-end pipeline for longitudinal MRI/CT analysis in spinal-cord injury research (wraps Spinal Cord Toolbox, dcm2niix) |
 | [**segmantR**](https://github.com/CTTIR/segmantR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889962.svg)](https://doi.org/10.5281/zenodo.21889962) ⧗ | Cell segmentation and annotation for histology and multiplexed tissue imaging with human-in-the-loop training (classical + Cellpose/StarDist/Mesmer) |
 | [**phenoloom**](https://github.com/CTTIR/phenoloom) | ●●○ | — | Suite package for CTTIR spatial biology, bringing together segmantR, cellspecR, gatekeepR and phenoscapR. |
+
+### DICOM Imaging
+
+| Package | Status | DOI | Description |
+|---|:---:|:---:|---|
+| [**scimagR**](https://github.com/CTTIR/scimagR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg)](https://doi.org/10.5281/zenodo.21889958) ⧗ | End-to-end pipeline for longitudinal MRI/CT analysis in spinal-cord injury research (wraps Spinal Cord Toolbox, dcm2niix) |
 | [**tbimagR**](https://github.com/CTTIR/tbimagR) | ●●○ | — | CT and MRI analysis in traumatic brain injury research and teaching: CT scores, haematoma volume, midline shift, skull stripping, registration of follow-up scans with lesion change maps, reader agreement, DICOM tools and synthetic head CT phantoms. |
 | [**thoraximagR**](https://github.com/CTTIR/thoraximagR) | ●○○ | — | Research and teaching tools for thoracic injury analysis: chest CT measurements, lung aeration, injury volumes, rib fracture patterns, published scores and synthetic CT examples. |
+
+### Gait Analysis
+
+| Package | Status | DOI | Description |
+|---|:---:|:---:|---|
 | [**gaitR**](https://github.com/CTTIR/gaitR) | ●○○ | — | Experimental clinical gait analysis in R: motion-capture and pose-estimation import, gait events and cycles, joint curves, force plates, spatiotemporal measures and interactive 3D inspection. |
+
+### Pressure Analysis
+
+| Package | Status | DOI | Description |
+|---|:---:|:---:|---|
+| [**pressR**](https://github.com/CTTIR/pressR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889954.svg)](https://doi.org/10.5281/zenodo.21889954) ⧗ | Parsing, analysis, and visualisation of capacitive pressure-distribution data (insoles, saddles, seating, pedography) |
 
 ### Spectral & Hyperspectral
 
@@ -74,7 +90,6 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 |---|:---:|:---:|---|
 | [**harbouR**](https://github.com/CTTIR/harbouR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889936.svg)](https://doi.org/10.5281/zenodo.21889936) ⧗ | Unofficial R client for the SeaTable REST API — read, write, and sync collaborative cloud databases from R |
 | [**lstparsR**](https://github.com/Clinical-Pharmacy-Saarland-University/lstparsR) | ●●○ | -na- | Parser for NONMEM `.lst` output files — extracts THETA / OMEGA / SIGMA estimates into tidy data frames for population PK/PD analysis |
-| [**pressR**](https://github.com/CTTIR/pressR) | ●●○ | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21889954.svg)](https://doi.org/10.5281/zenodo.21889954) ⧗ | Parsing, analysis, and visualisation of capacitive pressure-distribution data (insoles, saddles, seating, pedography) |
 | [**qviewparsR**](https://github.com/CTTIR/qviewparsR) | ●●● | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg)](https://doi.org/10.5281/zenodo.21395352) | Pure-R parser for the binary `.Q-View` project format used in chemiluminescent multiplex ELISA plate imaging |
 
 ### Methods & Analytics
