@@ -32,60 +32,60 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/bloodspottR"><strong>bloodspottR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/bloodspottR"><strong>bloodspottR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Experimental histology burden measurements, traceable review and Shiny exploration.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Experimental histology burden measurements, traceable review and Shiny exploration.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/cellreportR"><strong>cellreportR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/cellreportR"><strong>cellreportR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889928"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889928.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Cell-culture microscopy analysis, statistics and traceable reporting.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889928"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889928.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Cell-culture microscopy analysis, statistics and traceable reporting.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/cellspecR"><strong>cellspecR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/cellspecR"><strong>cellspecR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Release-candidate tools for segmented-cell tables: import, validation and verified exchange.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Release-candidate tools for segmented-cell tables: import, validation and verified exchange.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/gatekeepR"><strong>gatekeepR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/gatekeepR"><strong>gatekeepR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Release-candidate tools for marker thresholds, phenotyping and Shiny review.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Release-candidate tools for marker thresholds, phenotyping and Shiny review.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/mssrscopR"><strong>mssrscopR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/mssrscopR"><strong>mssrscopR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Experimental single-frame MSSR structure maps; imaging benefits remain unverified.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Experimental single-frame MSSR structure maps; imaging benefits remain unverified.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/phenoscapR"><strong>phenoscapR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/phenoscapR"><strong>phenoscapR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889952"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889952.svg" /></a>&nbsp;⧗</td>
-  <td width="316">QC, phenotyping, spatial statistics and plots for multiplexed single-cell imaging.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889952"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889952.svg" /></a>&nbsp;⧗</td>
+  <td width="302">QC, phenotyping, spatial statistics and plots for multiplexed single-cell imaging.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/segmantR"><strong>segmantR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/segmantR"><strong>segmantR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889962"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889962.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Cell segmentation and mask review with classical methods, Cellpose, StarDist and Mesmer.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889962"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889962.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Cell segmentation and mask review with classical methods, Cellpose, StarDist and Mesmer.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/phenoloom"><strong>phenoloom</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/phenoloom"><strong>phenoloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Spatial biology suite: segmantR, cellspecR, gatekeepR and phenoscapR.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Spatial biology suite: segmantR, cellspecR, gatekeepR and phenoscapR.</td>
 </tr>
 </tbody>
 </table>
@@ -95,30 +95,30 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/scimagR"><strong>scimagR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/scimagR"><strong>scimagR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889958"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Longitudinal MRI and CT analysis for spinal-cord injury research.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889958"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Longitudinal MRI and CT analysis for spinal-cord injury research.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/tbimagR"><strong>tbimagR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/tbimagR"><strong>tbimagR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Brain injury CT/MRI measurements, scores, skull stripping and longitudinal registration.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Brain injury CT/MRI measurements, scores, skull stripping and longitudinal registration.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/thoraximagR"><strong>thoraximagR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/thoraximagR"><strong>thoraximagR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Thoracic injury research: chest CT, lung aeration, injury volumes, rib patterns and scores.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Thoracic injury research: chest CT, lung aeration, injury volumes, rib patterns and scores.</td>
 </tr>
 </tbody>
 </table>
@@ -128,18 +128,18 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/gaitR"><strong>gaitR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/gaitR"><strong>gaitR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Experimental gait analysis: motion import, events, joint curves, forces and 3D views.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Experimental gait analysis: motion import, events, joint curves, forces and 3D views.</td>
 </tr>
 </tbody>
 </table>
@@ -149,18 +149,18 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/pressR"><strong>pressR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/pressR"><strong>pressR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889954"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889954.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Pressure-distribution analysis for insoles, saddles, seating and barefoot gait.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889954"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889954.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Pressure-distribution analysis for insoles, saddles, seating and barefoot gait.</td>
 </tr>
 </tbody>
 </table>
@@ -170,60 +170,60 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/cuvis.r"><strong>cuvis.r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/cuvis.r"><strong>cuvis.r</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889930"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889930.svg" /></a>&nbsp;⧗</td>
-  <td width="316">R bindings to the Cubert CUVIS SDK for hyperspectral data import, calibration and export.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889930"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889930.svg" /></a>&nbsp;⧗</td>
+  <td width="302">R bindings to the Cubert CUVIS SDK for hyperspectral data import, calibration and export.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hyperannotatR"><strong>hyperannotatR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hyperannotatR"><strong>hyperannotatR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889921"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889921.svg" /></a>&nbsp;⧗</td>
-  <td width="316">HSI region annotation and mask export to GeoJSON, QuPath and TIFF; formerly annotatR.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889921"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889921.svg" /></a>&nbsp;⧗</td>
+  <td width="302">HSI region annotation and mask export to GeoJSON, QuPath and TIFF; formerly annotatR.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hyperspectaculR"><strong>hyperspectaculR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hyperspectaculR"><strong>hyperspectaculR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889974"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889974.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Visualisation of hyperspectral images using the hyperspectR cube class.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889974"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889974.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Visualisation of hyperspectral images using the hyperspectR cube class.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hyperspectR"><strong>hyperspectR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hyperspectR"><strong>hyperspectR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889940"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889940.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Biomedical hyperspectral processing, from camera import to tissue oxygenation maps.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889940"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889940.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Biomedical hyperspectral processing, from camera import to tissue oxygenation maps.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/libscanR"><strong>libscanR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/libscanR"><strong>libscanR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889942"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889942.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Vendor-independent analysis and visualisation of biomedical LIBS spectra.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889942"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889942.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Vendor-independent analysis and visualisation of biomedical LIBS spectra.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/tivis.r"><strong>tivis.r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/tivis.r"><strong>tivis.r</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889970"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889970.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Pure-R reader for TIVITA hyperspectral recordings; no vendor SDK required.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889970"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889970.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Pure-R reader for TIVITA hyperspectral recordings; no vendor SDK required.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hyperloom"><strong>hyperloom</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hyperloom"><strong>hyperloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Hyperspectral suite: hyperspectR, hyperspectaculR, cuvis.r and tivis.r.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Hyperspectral suite: hyperspectR, hyperspectaculR, cuvis.r and tivis.r.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hypermodR"><strong>hypermodR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hypermodR"><strong>hypermodR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Planned hyperspectral modelling, validation and Shiny workflows.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Planned hyperspectral modelling, validation and Shiny workflows.</td>
 </tr>
 </tbody>
 </table>
@@ -233,18 +233,18 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/bambamR"><strong>bambamR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/bambamR"><strong>bambamR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889924"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889924.svg" /></a>&nbsp;⧗</td>
-  <td width="316">RNA-seq analysis from count matrices to figures and reports.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889924"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889924.svg" /></a>&nbsp;⧗</td>
+  <td width="302">RNA-seq analysis from count matrices to figures and reports.</td>
 </tr>
 </tbody>
 </table>
@@ -254,18 +254,18 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/molpathR"><strong>molpathR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/molpathR"><strong>molpathR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889946"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889946.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Molecular pathology platform for NGS files, XML/PDF reports and clinical data.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889946"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889946.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Molecular pathology platform for NGS files, XML/PDF reports and clinical data.</td>
 </tr>
 </tbody>
 </table>
@@ -275,30 +275,30 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/harbouR"><strong>harbouR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/harbouR"><strong>harbouR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889936"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889936.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Unofficial SeaTable REST API client for reading, writing and syncing data in R.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889936"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889936.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Unofficial SeaTable REST API client for reading, writing and syncing data in R.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/Clinical-Pharmacy-Saarland-University/lstparsR"><strong>lstparsR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/Clinical-Pharmacy-Saarland-University/lstparsR"><strong>lstparsR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">-na-</td>
-  <td width="316">NONMEM .lst parser for tidy THETA, OMEGA and SIGMA estimates in PK/PD analysis.</td>
+  <td width="280" nowrap align="center">-na-</td>
+  <td width="302">NONMEM .lst parser for tidy THETA, OMEGA and SIGMA estimates in PK/PD analysis.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/qviewparsR"><strong>qviewparsR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/qviewparsR"><strong>qviewparsR</strong></a></td>
   <td width="70" nowrap align="center">●●●</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21395352" title="Zenodo DOI: 10.5281/zenodo.21395352"><img alt="Zenodo DOI: 10.5281/zenodo.21395352" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg" width="193" /></a><br /><a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR"><img alt="CRAN DOI: 10.32614/CRAN.package.qviewparsR" src="https://zenodo.org/badge/DOI/10.32614/CRAN.package.qviewparsR.svg" width="193" /></a></td>
-  <td width="316">Pure-R parser for binary .Q-View files from chemiluminescent multiplex ELISA imaging.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21395352" title="Zenodo DOI: 10.5281/zenodo.21395352"><img alt="Zenodo DOI: 10.5281/zenodo.21395352" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg" /></a><br /><a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR"><img alt="CRAN DOI: 10.32614/CRAN.package.qviewparsR" src="https://zenodo.org/badge/DOI/10.32614/CRAN.package.qviewparsR.svg" /></a></td>
+  <td width="302">Pure-R parser for binary .Q-View files from chemiluminescent multiplex ELISA imaging.</td>
 </tr>
 </tbody>
 </table>
@@ -308,48 +308,48 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/scimapR"><strong>scimapR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/scimapR"><strong>scimapR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889960"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889960.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Reproducible science mapping, bibliometrics and embedding-aware literature analysis.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889960"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889960.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Reproducible science mapping, bibliometrics and embedding-aware literature analysis.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/songR"><strong>songR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/songR"><strong>songR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889964"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889964.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Native R/C++ SONG implementation for nonlinear dimensionality reduction.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889964"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889964.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Native R/C++ SONG implementation for nonlinear dimensionality reduction.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/inferguidR"><strong>inferguidR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/inferguidR"><strong>inferguidR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Guided inference, power and diagnostic-accuracy analysis with a Shiny workbench.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Guided inference, power and diagnostic-accuracy analysis with a Shiny workbench.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/infercalcR"><strong>infercalcR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/infercalcR"><strong>infercalcR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Statistical procedures, descriptive summaries and diagnostic calculations in R.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Statistical procedures, descriptive summaries and diagnostic calculations in R.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/infereportR"><strong>infereportR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/infereportR"><strong>infereportR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Tables, manuscript text and ggplot annotations from finalised statistical results.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Tables, manuscript text and ggplot annotations from finalised statistical results.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/sorenR"><strong>sorenR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/sorenR"><strong>sorenR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Experimental self-organising representations with bounded updates.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Experimental self-organising representations with bounded updates.</td>
 </tr>
 </tbody>
 </table>
@@ -359,48 +359,48 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/hexmakR"><strong>hexmakR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hexmakR"><strong>hexmakR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889938"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889938.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Customisable hex sticker logos for R packages.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889938"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889938.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Customisable hex sticker logos for R packages.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/reflowR"><strong>reflowR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/reflowR"><strong>reflowR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889956"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889956.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Custom workflowr themes and templates for reproducible R research sites.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889956"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889956.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Custom workflowr themes and templates for reproducible R research sites.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/themakR"><strong>themakR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/themakR"><strong>themakR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889968"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889968.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Shared pkgdown theme for CTTIR packages, with matching light and dark modes.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889968"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889968.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Shared pkgdown theme for CTTIR packages, with matching light and dark modes.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/cttiR"><strong>cttiR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/cttiR"><strong>cttiR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Development tools for research-project setup, workflow selection and analysis scaffolding.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Development tools for research-project setup, workflow selection and analysis scaffolding.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/qupflowR"><strong>qupflowR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/qupflowR"><strong>qupflowR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Experimental QuPath protocol helpers; live bridge, app and workflow engine remain planned.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Experimental QuPath protocol helpers; live bridge, app and workflow engine remain planned.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/revstudR"><strong>revstudR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/revstudR"><strong>revstudR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">R client and Shiny workbench for traceable evidence reviews and versioned decisions.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">R client and Shiny workbench for traceable evidence reviews and versioned decisions.</td>
 </tr>
 </tbody>
 </table>
@@ -427,30 +427,30 @@ remotes::install_github("CTTIR/<package>")
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/brainwritR"><strong>brainwritR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/brainwritR"><strong>brainwritR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Development Shiny app for classroom brainwriting, with timed rounds and QR participation.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Development Shiny app for classroom brainwriting, with timed rounds and QR participation.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/shinylaunchR"><strong>shinylaunchR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/shinylaunchR"><strong>shinylaunchR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889984"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Launches package apps, Shiny sources and hosted URLs; 0.1.0 released, 0.2.0-rc.1 pending.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889984"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Launches package apps, Shiny sources and hosted URLs; 0.1.0 released, 0.2.0-rc.1 pending.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/delphyR"><strong>delphyR</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/delphyR"><strong>delphyR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Development Delphi-study platform with R analysis, multilingual Shiny and PostgreSQL.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Development Delphi-study platform with R analysis, multilingual Shiny and PostgreSQL.</td>
 </tr>
 </tbody>
 </table>
@@ -466,30 +466,30 @@ remotes::install_github("CTTIR/<package>")
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/argus-one"><strong>argus-one</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/argus-one"><strong>argus-one</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889976"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889976.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Zotero DOI-based duplicate merging, preserving collections, tags and attachments.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889976"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889976.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Zotero DOI-based duplicate merging, preserving collections, tags and attachments.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/attaclone-dedup"><strong>attaclone-dedup</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/attaclone-dedup"><strong>attaclone-dedup</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889978"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889978.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Zotero attachment deduplication by content hash, with review for annotated PDFs.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889978"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889978.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Zotero attachment deduplication by content hash, with review for annotated PDFs.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/metadata-mender"><strong>metadata-mender</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/metadata-mender"><strong>metadata-mender</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="230" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889980"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889980.svg" /></a>&nbsp;⧗</td>
-  <td width="316">Zotero metadata reconciliation across literature services and research registries.</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889980"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889980.svg" /></a>&nbsp;⧗</td>
+  <td width="302">Zotero metadata reconciliation across literature services and research registries.</td>
 </tr>
 </tbody>
 </table>
@@ -503,36 +503,36 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/courses"><strong>R Courses</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/courses"><strong>R Courses</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Four-course R curriculum: biostatistics, regression, study design and machine learning.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Four-course R curriculum: biostatistics, regression, study design and machine learning.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/tutorials"><strong>R Tutorials</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/tutorials"><strong>R Tutorials</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Practical R tutorials covering statistical methods and data analysis.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Practical R tutorials covering statistical methods and data analysis.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/clinical-data-science-in-r-course"><strong>Clinical Data Science</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/clinical-data-science-in-r-course"><strong>Clinical Data Science</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Eight clinical data science workshops with R labs on synthetic data.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Eight clinical data science workshops with R labs on synthetic data.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/equilibria"><strong>Game Theory in R</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/equilibria"><strong>Game Theory in R</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Four R courses on game theory, decisions, simulation and statistical learning.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Four R courses on game theory, decisions, simulation and statistical learning.</td>
 </tr>
 </tbody>
 </table>
@@ -544,36 +544,36 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/methods-in-r"><strong>methods-in-r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/methods-in-r"><strong>methods-in-r</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">R methods reference for biomedical authors and reviewers, with code and diagnostics.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">R methods reference for biomedical authors and reviewers, with code and diagnostics.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/clinical-data-science-in-r"><strong>clinical-data-science-in-r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/clinical-data-science-in-r"><strong>clinical-data-science-in-r</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Clinical data science and trauma research textbook with 28 chapters and synthetic R labs.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Clinical data science and trauma research textbook with 28 chapters and synthetic R labs.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/scientometrics-in-r"><strong>scientometrics-in-r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/scientometrics-in-r"><strong>scientometrics-in-r</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Open R book on bibliometrics, research networks, text mining and reporting.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Open R book on bibliometrics, research networks, text mining and reporting.</td>
 </tr>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/strategy-in-r"><strong>strategy-in-r</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/strategy-in-r"><strong>strategy-in-r</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Open R book on game theory, simulation and machine intelligence.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Open R book on game theory, simulation and machine intelligence.</td>
 </tr>
 </tbody>
 </table>
@@ -585,18 +585,18 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 <table width="100%">
 <thead>
 <tr>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
   <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="230" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="316" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
 </tr>
 </thead>
 <tbody>
 <tr>
-  <td width="230" nowrap><a href="https://github.com/CTTIR/ressources"><strong>ressources</strong></a></td>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/ressources"><strong>ressources</strong></a></td>
   <td width="70" nowrap align="center">—</td>
-  <td width="230" nowrap align="center">—</td>
-  <td width="316">Shared references, assets and supporting material for CTTIR research.</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Shared references, assets and supporting material for CTTIR research.</td>
 </tr>
 </tbody>
 </table>
