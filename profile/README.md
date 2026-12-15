@@ -103,6 +103,12 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 </thead>
 <tbody>
 <tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/fracimagR"><strong>fracimagR</strong></a></td>
+  <td width="70" nowrap align="center">○○○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Fracture imaging: classifications as code, radiograph geometry, CT fragments, gaps, vertebral heights and healing.</td>
+</tr>
+<tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/scimagR"><strong>scimagR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
   <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889958"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889958.svg" /></a>&nbsp;⧗</td>
@@ -110,13 +116,13 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/sonographR"><strong>sonographR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
+  <td width="70" nowrap align="center">●○○</td>
   <td width="280" nowrap align="center">—</td>
   <td width="302">Ultrasound collection, calibrated DICOM measurements, Doppler analysis and spatial 3D reconstruction. <a href="https://cttir.github.io/sonographR/">Guides and examples</a>.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/tbimagR"><strong>tbimagR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
+  <td width="70" nowrap align="center">●○○</td>
   <td width="280" nowrap align="center">—</td>
   <td width="302">Brain injury CT/MRI measurements, scores, skull stripping and longitudinal registration.</td>
 </tr>
@@ -125,6 +131,12 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
   <td width="70" nowrap align="center">●○○</td>
   <td width="280" nowrap align="center">—</td>
   <td width="302">Thoracic injury research: chest CT, lung aeration, injury volumes, rib patterns and scores.</td>
+</tr>
+<tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/vascimagR"><strong>vascimagR</strong></a></td>
+  <td width="70" nowrap align="center">○○○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Vascular injury imaging: CT angiography vessel measures, injury grades, extravasation and bleeding measures.</td>
 </tr>
 </tbody>
 </table>
