@@ -185,6 +185,28 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 
 ### Spectral & Hyperspectral
 
+[**hyperloom**](https://cttir.github.io/hyperloom/) installs and attaches all nine imaging packages.
+The [worked example](https://cttir.github.io/website/projects/hsi-tissue-characterization/)
+follows a synthetic measurement through a missing frame, a reviewed region and a model input.
+
+```r
+# Once in an R 4.5+ project with pak installed
+pak::pkg_install("CTTIR/hyperloom")
+
+library(hyperloom)
+hyperloom_status()
+hyperloom_conflicts()
+```
+
+Read Cubert data with [cuvis.r](https://github.com/CTTIR/cuvis.r) or TIVITA scans with
+[tivis.r](https://github.com/CTTIR/tivis.r). Use [hyperspectR](https://github.com/CTTIR/hyperspectR)
+for cubes, [hypervideoR](https://cttir.github.io/hypervideoR/) for sequences and
+[hyperspectaculR](https://github.com/CTTIR/hyperspectaculR) for figures.
+Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segment supported pixels in
+[segmantR](https://cttir.github.io/segmantR/), check mask exchange with
+[qupflowR](https://cttir.github.io/qupflowR/) and prepare grouped evaluations with
+[hypermodR](https://cttir.github.io/hypermodR/). Real Cubert file access requires the linked CUVIS SDK.
+
 <table width="100%">
 <thead>
 <tr>
@@ -235,7 +257,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
   <td width="194" nowrap><a href="https://github.com/CTTIR/hyperloom"><strong>hyperloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
   <td width="280" nowrap align="center">—</td>
-  <td width="302">Installs hyperspectR, hyperspectaculR, hypervideoR, cuvis.r and tivis.r.</td>
+  <td width="302">Install and load nine imaging packages together. <a href="https://cttir.github.io/hyperloom/articles/hyperloom.html">Check versions and walk through a frame handoff</a>.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/hypervideoR"><strong>hypervideoR</strong></a></td>
