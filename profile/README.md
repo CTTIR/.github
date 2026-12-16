@@ -235,13 +235,19 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
   <td width="194" nowrap><a href="https://github.com/CTTIR/hyperloom"><strong>hyperloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
   <td width="280" nowrap align="center">—</td>
-  <td width="302">Hyperspectral suite: hyperspectR, hyperspectaculR, cuvis.r and tivis.r.</td>
+  <td width="302">Installs hyperspectR, hyperspectaculR, hypervideoR, cuvis.r and tivis.r.</td>
+</tr>
+<tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/hypervideoR"><strong>hypervideoR</strong></a></td>
+  <td width="70" nowrap align="center">●●○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Inspect recorded hyperspectral sequences, time gaps and quality masks in R. <a href="https://cttir.github.io/website/projects/hsi-tissue-characterization/#replay-a-spectral-sequence-with-a-missing-frame">Worked example</a></td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/hypermodR"><strong>hypermodR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
   <td width="280" nowrap align="center">—</td>
-  <td width="302">Planned hyperspectral modelling, validation and Shiny workflows.</td>
+  <td width="302">Hyperspectral modelling, grouped evaluation and temporal reference models.</td>
 </tr>
 </tbody>
 </table>
