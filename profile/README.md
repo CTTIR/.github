@@ -188,6 +188,8 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 [**hyperloom**](https://cttir.github.io/hyperloom/) installs and attaches all nine imaging packages.
 The [worked example](https://cttir.github.io/website/projects/hsi-tissue-characterization/)
 follows a synthetic measurement through a missing frame, a reviewed region and a model input.
+The [response maps](https://cttir.github.io/website/projects/hsi-tissue-characterization/#measure-change-without-bridging-the-gap)
+show how much observed time contributes to each estimate.
 
 ```r
 # Once in an R 4.5+ project with pak installed
@@ -196,6 +198,9 @@ pak::pkg_install("CTTIR/hyperloom")
 library(hyperloom)
 hyperloom_status()
 hyperloom_conflicts()
+if ("hyperloom_preflight" %in% getNamespaceExports("hyperloom")) {
+  hyperloom_preflight(c("temporal", "display", "stability"))
+}
 ```
 
 Read Cubert data with [cuvis.r](https://github.com/CTTIR/cuvis.r) or TIVITA scans with
