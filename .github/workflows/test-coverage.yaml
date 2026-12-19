@@ -14,6 +14,10 @@
 on:
   workflow_call:
     inputs:
+      extra-packages:
+        description: "Additional dependencies for this job."
+        type: string
+        default: ""
       floor:
         description: "Minimum coverage percentage. 0 disables the gate."
         type: number
@@ -48,7 +52,11 @@ jobs:
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::covr, any::xml2, local::.
+          extra-packages: |
+            any::covr
+            any::xml2
+            local::.
+            ${{ inputs.extra-packages }}
           needs: coverage
 
       - name: Measure coverage

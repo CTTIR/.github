@@ -9,6 +9,10 @@
 on:
   workflow_call:
     inputs:
+      linux-stable-extra-packages:
+        description: "Additional dependencies for stable and previous R releases on Linux, excluding oldrel-3."
+        type: string
+        default: ""
       bioc-repository:
         description: "Compatibility input; pak resolves Bioconductor dependencies automatically."
         type: boolean
@@ -135,6 +139,7 @@ jobs:
         with:
           extra-packages: |
             any::rcmdcheck
+            ${{ runner.os == 'Linux' && (matrix.config.r == 'release' || matrix.config.r == 'oldrel-1') && inputs.linux-stable-extra-packages || '' }}
             txdbmaker=?ignore-before-r=4.4.0
             anndataR=?ignore-before-r=4.5.0
             ${{ matrix.config.r == 'oldrel-3' && inputs.old-r-extra-packages || '' }}

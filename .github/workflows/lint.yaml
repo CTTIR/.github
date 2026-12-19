@@ -10,6 +10,10 @@
 on:
   workflow_call:
     inputs:
+      extra-packages:
+        description: "Additional dependencies for this job."
+        type: string
+        default: ""
       blocking:
         description: "Fail the build on lint findings."
         type: boolean
@@ -68,7 +72,10 @@ jobs:
 
       - uses: r-lib/actions/setup-r-dependencies@v2
         with:
-          extra-packages: any::lintr, local::.
+          extra-packages: |
+            any::lintr
+            local::.
+            ${{ inputs.extra-packages }}
           needs: lint
 
       - name: Lint
