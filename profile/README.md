@@ -4,7 +4,7 @@
 
 **Reproducible computational tools, analyses, and teaching resources for trauma and tissue injury research.**
 
-[Website](https://cttir.github.io/website/) · [R Tutorials](https://github.com/CTTIR/tutorials) · [R Courses](https://github.com/CTTIR/courses) · [Resources](https://github.com/CTTIR/ressources)
+[Website](https://cttir.github.io/website/) · [Books](https://cttir.github.io/website/books/) · [R Tutorials](https://github.com/CTTIR/tutorials) · [R Courses](https://github.com/CTTIR/courses) · [Resources](https://github.com/CTTIR/ressources)
 
 </div>
 
@@ -565,7 +565,7 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
   <td width="194" nowrap><a href="https://github.com/CTTIR/courses"><strong>R Courses</strong></a></td>
   <td width="70" nowrap align="center">—</td>
   <td width="280" nowrap align="center">—</td>
-  <td width="302">Four-course R curriculum: biostatistics, regression, study design and machine learning.</td>
+  <td width="302">Ten courses in R and Quarto with 115 labs over 23 weeks. The programme covers statistics, study design, visualisation, imaging and research practice.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/tutorials"><strong>R Tutorials</strong></a></td>
@@ -592,39 +592,64 @@ Install by downloading the `.xpi` from the corresponding repository's Releases p
 
 ## Books
 
-<table width="100%">
-<thead>
-<tr>
-  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="70" nowrap>Status</th>
-  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
-</tr>
-</thead>
+The [book catalogue](https://cttir.github.io/website/books/) lists nine open books. Search by method or R package. Each title opens the online edition.
+
+<table>
+<thead><tr><th scope="col">Cover</th><th scope="col">Book and downloads</th></tr></thead>
 <tbody>
 <tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/methods-in-r"><strong>methods-in-r</strong></a></td>
-  <td width="70" nowrap align="center">—</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">R methods reference for biomedical authors and reviewers, with code and diagnostics.</td>
+  <td width="78"><a href="https://cttir.github.io/methods-in-r/"><img width="72" alt="Methods in R cover" src="https://raw.githubusercontent.com/CTTIR/methods-in-r/main/images/cover.png"></a></td>
+  <td><a href="https://cttir.github.io/methods-in-r/"><strong>Methods in R</strong></a><br>
+  Choose a statistical method, estimate the sample size and assess predictions in a separate sample. The examples include diagnostic checks for peer review.<br>
+  <a href="https://cttir.github.io/methods-in-r/methods-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/methods-in-r/methods-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/methods-in-r">Source</a></td>
 </tr>
 <tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/clinical-data-science-in-r"><strong>clinical-data-science-in-r</strong></a></td>
-  <td width="70" nowrap align="center">—</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Clinical data science and trauma research textbook with 28 chapters and synthetic R labs.</td>
+  <td width="78"><a href="https://cttir.github.io/clinical-data-science-in-r/"><img width="72" alt="Clinical Data Science in R cover" src="https://raw.githubusercontent.com/CTTIR/clinical-data-science-in-r/main/images/cover.png"></a></td>
+  <td><a href="https://cttir.github.io/clinical-data-science-in-r/"><strong>Clinical Data Science in R</strong></a><br>
+  Follow a clinical question through model development and evaluation. The 28 chapters include R exercises with synthetic data.<br>
+  <a href="https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/clinical-data-science-in-r/clinical-data-science-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/clinical-data-science-in-r">Source</a></td>
 </tr>
 <tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/scientometrics-in-r"><strong>scientometrics-in-r</strong></a></td>
-  <td width="70" nowrap align="center">—</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Open R book on bibliometrics, research networks, text mining and reporting.</td>
+  <td width="78"><a href="https://cttir.github.io/quantitative-imaging-in-r/"><img width="72" alt="Quantitative Imaging in R cover" src="https://raw.githubusercontent.com/CTTIR/quantitative-imaging-in-r/main/images/cover-web.png"></a></td>
+  <td><a href="https://cttir.github.io/quantitative-imaging-in-r/"><strong>Quantitative Imaging in R</strong></a><br>
+  Read the geometry of a DICOM series and calculate volume, overlap and registration error in physical units.<br>
+  <a href="https://cttir.github.io/quantitative-imaging-in-r/quantitative-imaging-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/quantitative-imaging-in-r/quantitative-imaging-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/quantitative-imaging-in-r">Source</a></td>
 </tr>
 <tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/strategy-in-r"><strong>strategy-in-r</strong></a></td>
-  <td width="70" nowrap align="center">—</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Open R book on game theory, simulation and machine intelligence.</td>
+  <td width="78"><a href="https://cttir.github.io/spatial-image-analysis-in-r/"><img width="72" alt="Spatial Image Analysis in R cover" src="https://raw.githubusercontent.com/CTTIR/spatial-image-analysis-in-r/main/images/cover-web.png"></a></td>
+  <td><a href="https://cttir.github.io/spatial-image-analysis-in-r/"><strong>Spatial Image Analysis in R</strong></a><br>
+  Use PhenoLoom to track objects across image tiles. Examine how segmentation and the definition of a neighbourhood affect the comparison between images.<br>
+  <a href="https://cttir.github.io/spatial-image-analysis-in-r/spatial-image-analysis-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/spatial-image-analysis-in-r/spatial-image-analysis-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/spatial-image-analysis-in-r">Source</a></td>
+</tr>
+<tr>
+  <td width="78"><a href="https://cttir.github.io/hyperspectral-imaging-in-r/"><img width="72" alt="Hyperspectral Imaging in R cover" src="https://raw.githubusercontent.com/CTTIR/hyperspectral-imaging-in-r/main/images/cover-web.png"></a></td>
+  <td><a href="https://cttir.github.io/hyperspectral-imaging-in-r/"><strong>Hyperspectral Imaging in R</strong></a><br>
+  Use HyperLoom to calibrate a spectrum and assess predictions in an independent acquisition series.<br>
+  <a href="https://cttir.github.io/hyperspectral-imaging-in-r/hyperspectral-imaging-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/hyperspectral-imaging-in-r/hyperspectral-imaging-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/hyperspectral-imaging-in-r">Source</a></td>
+</tr>
+<tr>
+  <td width="78"><a href="https://cttir.github.io/gait-analysis-in-r/"><img width="72" alt="Gait Analysis in R cover" src="https://raw.githubusercontent.com/CTTIR/gait-analysis-in-r/main/images/cover-web.png"></a></td>
+  <td><a href="https://cttir.github.io/gait-analysis-in-r/"><strong>Gait Analysis in R</strong></a><br>
+  Use gaitR to align two recordings of a walk, identify initial contact and distinguish step duration from stride duration.<br>
+  <a href="https://cttir.github.io/gait-analysis-in-r/gait-analysis-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/gait-analysis-in-r/gait-analysis-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/gait-analysis-in-r">Source</a></td>
+</tr>
+<tr>
+  <td width="78"><a href="https://cttir.github.io/pressure-analysis-in-r/"><img width="72" alt="Pressure Analysis in R cover" src="https://raw.githubusercontent.com/CTTIR/pressure-analysis-in-r/main/images/cover-web.png"></a></td>
+  <td><a href="https://cttir.github.io/pressure-analysis-in-r/"><strong>Pressure Analysis in R</strong></a><br>
+  Use pressR to calculate force from local pressure and sensor area. Follow the centre of pressure over the contact period.<br>
+  <a href="https://cttir.github.io/pressure-analysis-in-r/pressure-analysis-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/pressure-analysis-in-r/pressure-analysis-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/pressure-analysis-in-r">Source</a></td>
+</tr>
+<tr>
+  <td width="78"><a href="https://cttir.github.io/scientometrics-in-r/"><img width="72" alt="Scientometrics in R cover" src="https://raw.githubusercontent.com/CTTIR/scientometrics-in-r/main/images/cover-corrected.png"></a></td>
+  <td><a href="https://cttir.github.io/scientometrics-in-r/"><strong>Scientometrics in R</strong></a><br>
+  Examine citation counts, collaboration networks and publication trends. The examples cover data collection and reproducible reporting.<br>
+  <a href="https://cttir.github.io/scientometrics-in-r/scientometrics-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/scientometrics-in-r/scientometrics-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/scientometrics-in-r">Source</a></td>
+</tr>
+<tr>
+  <td width="78"><a href="https://cttir.github.io/strategy-in-r/"><img width="72" alt="Strategy in R cover" src="https://raw.githubusercontent.com/CTTIR/strategy-in-r/main/images/cover.png"></a></td>
+  <td><a href="https://cttir.github.io/strategy-in-r/"><strong>Strategy in R</strong></a><br>
+  Compare strategies in repeated games and examine how changes to the decision rule affect the simulation.<br>
+  <a href="https://cttir.github.io/strategy-in-r/strategy-in-r.pdf">PDF</a> · <a href="https://cttir.github.io/strategy-in-r/strategy-in-r.epub">EPUB</a> · <a href="https://github.com/CTTIR/strategy-in-r">Source</a></td>
 </tr>
 </tbody>
 </table>

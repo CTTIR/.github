@@ -14,6 +14,10 @@ Infrastructure repositories are omitted from the public directory. When visibili
 or repository names change, update both directories and keep private repositories
 out of the public profile.
 
+For each title in the [book catalogue](https://cttir.github.io/website/books/),
+check the cover, online edition, PDF, EPUB and source links in the Books section
+of the profile when publishing a revised edition.
+
 ## Use in an R package
 
 Create `.github/workflows/check.yaml` in a repository containing a valid
