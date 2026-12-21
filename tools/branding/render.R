@@ -11,10 +11,7 @@ run_branding <- function() {
     stop("Supply an output directory or --apply.")
   }
   apply <- identical(params, "--apply")
-  if (!requireNamespace("hexmakR", quietly = TRUE) ||
-      utils::packageVersion("hexmakR") < "0.2.0") {
-    stop("Install hexmakR >= 0.2.0 to use the approved v5 artwork library.")
-  }
+  if (!requireNamespace("rsvg", quietly = TRUE)) stop("Install rsvg for the institution PDFs.")
 
   required <- c("packages.csv", "design_tokens.csv", file.path("R", c(
     "cttir_hex.R", "tokens.R", "accessibility.R", "palette.R",
@@ -130,6 +127,30 @@ run_branding <- function() {
     directory <- file.path(output, if (name == "CTTIR") "CTTIR-brand" else name)
     # Approved masters preserve the supplied v5 name outlines exactly.
     dir.create(directory, recursive = TRUE, showWarnings = FALSE)
+    if (name == "CTTIR") {
+      # Keep existing links to the organisation in sync with the standalone mark.
+      source(file.path(branding, "R", "institution.R"), local = TRUE)
+      source(file.path(branding, "institution.R"), local = TRUE)
+      render_institution(directory)
+      for (suffix in c("", "-dark", "-mono")) {
+        for (src in c("logo", "mark")) {
+          stem <- if (src == "logo") "lockup" else "hex"
+          from <- file.path(directory, paste0(src, suffix))
+          to <- file.path(directory, paste0(stem, suffix))
+          for (ext in c(".svg", ".png")) {
+            if (!file.copy(paste0(from, ext), paste0(to, ext), overwrite = TRUE)) {
+              stop("Could not copy the CTTIR artwork.")
+            }
+          }
+          rsvg::rsvg_pdf(paste0(from, ".svg"), paste0(to, ".pdf"))
+        }
+      }
+      next
+    }
+    if (!requireNamespace("hexmakR", quietly = TRUE) ||
+        utils::packageVersion("hexmakR") < "0.2.0") {
+      stop("Install hexmakR >= 0.2.0 to use the approved v5 artwork library.")
+    }
     for (layout in c("hex", "lockup")) {
       for (mode in c("light", "dark", "mono")) {
         for (format in c("svg", "png", "pdf")) {

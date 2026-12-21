@@ -52,31 +52,25 @@ favicons and explicitly compact symbols use artwork-only variants.
 
 ## Institution logo
 
-CTTIR itself uses a square, not a hex, so the organisation never reads as one
-more package. Four material ribbons interlock around a square core, the joined
-ribbons of the CTTIR hex mark rebuilt on a square. The wordmark sets CTTIR in
-JetBrains Mono SemiBold with the second T in gold, and the full name in Inter.
+**Signal im Signal** has one bar per letter of CTTIR. Read each group of
+eight apertures from left to right, most significant bit first. Short means
+zero and long means one. The two T bars have the same code at different
+heights. The wordmark retains JetBrains Mono and Inter.
 
-The institution logo and cttiR share the reserved `core` palette, which no
-topic family uses: the cttiR scale of near-black, white and slate grey with a
-gold accent on the rim, one ribbon and the second T. `topic,core` holds the
-gold for dark surfaces (#D4AF37); `core,accent_light` holds the deeper gold
-used on light surfaces (#9A7B26), because #D4AF37 is only 2:1 against white.
-`cttir_style("core", mode)` builds it from the platform scale. Greyscale
-versions use the shared v5 greys.
-
-`R/institution.R` draws it and `institution.R` writes the files:
+Run these from the repository root with R, Cairo graphics and rsvg installed.
 
 ```sh
-Rscript tools/branding/institution.R /path/to/review
 Rscript tools/branding/institution.R --apply
+Rscript tools/branding/render.R --apply
 ```
 
-`--apply` writes `assets/branding/institution/`: `logo` (mark and name) and
-`mark` in light, `-dark` and `-mono` as SVG and PNG; dark icons from 16 to
-512 px and `favicon.svg`; and the opaque `apple-touch-icon.png` and
-`github-avatar.png`. Icons of 64 px and below omit the hairline highlight.
-Re-rendering produces identical files.
+The first command writes the institution mark, wordmark, icons and avatar
+to `assets/branding/institution/`. The second updates the older public paths
+in `assets/branding/` using the same geometry. For a preview, replace
+`--apply` with an output directory. Default and mono artwork is black on
+transparent, and the dark variant is white on transparent. The GitHub
+avatar and device icons have a white background. Icons below 160 pixels
+omit the apertures. The SVG favicon follows the browser colour scheme.
 
 ## Square logos for software that is not an R package
 

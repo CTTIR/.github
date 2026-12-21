@@ -1,5 +1,10 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CTTIR/.github/main/assets/branding/institution/mark-dark.svg">
+  <img src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/branding/institution/mark.svg" width="180" height="180" alt="CTTIR">
+</picture>
+
 # Computational Trauma and Tissue Injury Research
 
 **Reproducible computational tools, analyses, and teaching resources for trauma and tissue injury research.**
