@@ -28,6 +28,28 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 
 ### Microscopy
 
+[**phenoloom**](https://github.com/CTTIR/phenoloom#readme) installs four R packages for spatial biology.
+Use [segmantR](https://github.com/CTTIR/segmantR) to outline cells and [cellspecR](https://github.com/CTTIR/cellspecR) to check the measurements for each cell.
+[gatekeepR](https://github.com/CTTIR/gatekeepR) assigns phenotypes from marker thresholds.
+[phenoscapR](https://github.com/CTTIR/phenoscapR) shows where those cells lie and which cells are neighbours.
+
+The [worked examples](https://cttir.github.io/spatial-image-analysis-in-r/) examine how an object boundary affects a measurement.
+To start with a simulated table, load the four namespaces and check the cell and image identifiers.
+
+```r
+# Once per project, with CRAN configured
+install.packages(
+  "phenoloom",
+  repos = c("https://cttir.r-universe.dev", getOption("repos"))
+)
+
+members <- c("segmantR", "cellspecR", "gatekeepR", "phenoscapR")
+invisible(lapply(members, loadNamespace))
+cells <- cellspecR::cs_example()
+cellspecR::cs_assert_valid(cells)
+cells
+```
+
 <!-- Shared column widths; nonbreaking header padding also preserves alignment on narrow screens. -->
 <table width="100%">
 <thead>
@@ -405,6 +427,33 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 </tbody>
 </table>
 
+### Consensus & ideation
+
+<table width="100%">
+<thead>
+<tr>
+  <th scope="col" width="194" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;</span>Package / Resource<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="70" nowrap>Status</th>
+  <th scope="col" width="280" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>DOI<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+  <th scope="col" width="302" nowrap><span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>Description<span aria-hidden="true">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/brainwritR"><strong>brainwritR</strong></a></td>
+  <td width="70" nowrap align="center">●●○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Development Shiny app for classroom brainwriting, with timed rounds and QR participation.</td>
+</tr>
+<tr>
+  <td width="194" nowrap><a href="https://github.com/CTTIR/delphyR"><strong>delphyR</strong></a></td>
+  <td width="70" nowrap align="center">●○○</td>
+  <td width="280" nowrap align="center">—</td>
+  <td width="302">Development Delphi-study platform with R analysis, multilingual Shiny and PostgreSQL.</td>
+</tr>
+</tbody>
+</table>
+
 ### Reproducibility & Tooling
 
 <table width="100%">
@@ -470,8 +519,7 @@ remotes::install_github("CTTIR/<package>")
 
 ## Applications
 
-> Standalone apps and tools that complement the R package suite.
-> inferguidR and revstudR also provide Shiny workbenches inside their packages.
+> Open Shiny applications from a single desktop window with shinylaunchR.
 >
 > **Status** &nbsp; ●●● published &nbsp;·&nbsp; ●●○ usable &nbsp;·&nbsp; ●○○ draft &nbsp;·&nbsp; ○○○ idea
 
@@ -486,22 +534,10 @@ remotes::install_github("CTTIR/<package>")
 </thead>
 <tbody>
 <tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/brainwritR"><strong>brainwritR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Development Shiny app for classroom brainwriting, with timed rounds and QR participation.</td>
-</tr>
-<tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/shinylaunchR"><strong>shinylaunchR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
   <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889984"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg" /></a>&nbsp;⧗</td>
   <td width="302">Launches package apps, Shiny sources and hosted URLs; 0.1.0 released, 0.2.0-rc.1 pending.</td>
-</tr>
-<tr>
-  <td width="194" nowrap><a href="https://github.com/CTTIR/delphyR"><strong>delphyR</strong></a></td>
-  <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Development Delphi-study platform with R analysis, multilingual Shiny and PostgreSQL.</td>
 </tr>
 </tbody>
 </table>
