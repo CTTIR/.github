@@ -78,18 +78,49 @@ jobs:
 
       # Only a count is printed: the terms and the lines that match must not
       # appear in a public log. Run the same grep locally to see where.
+      # A package may list Perl regular expressions, one per line, in
+      # .github/private-terms-allow. Lines matching one of them are not
+      # scanned; this is meant for the author metadata of consenting
+      # co-authors (DESCRIPTION, CITATION, README author lists). A file is
+      # reported only if a private term remains in its other lines.
       - name: Check for private terms
         if: env.CTTIR_PRIVATE_TERMS != '' && runner.os == 'Linux' && matrix.config.r == 'release'
         shell: bash
         run: |
           set +e
-          grep -r -I -P -l --exclude-dir=.git -e "$CTTIR_PRIVATE_TERMS" . > "$RUNNER_TEMP/private-hits.txt"
+          allow=.github/private-terms-allow
+          grep -r -I -P -l -Z --exclude-dir=.git --exclude=private-terms-allow \
+            -e "$CTTIR_PRIVATE_TERMS" . > "$RUNNER_TEMP/private-candidates"
           status=$?
           set -e
           if [ "$status" -gt 1 ]; then
             echo "::error::The private-term scan could not run."
             exit 1
           fi
+          : > "$RUNNER_TEMP/private-hits.txt"
+          if [ -s "$allow" ]; then
+            # grep -P takes a single pattern, so the lines are joined.
+            grep -v -E '^[[:space:]]*(#|$)' "$allow" | sed 's/.*/(?:&)/' | paste -s -d '|' > "$RUNNER_TEMP/private-allow" || true
+          else
+            : > "$RUNNER_TEMP/private-allow"
+          fi
+          while IFS= read -r -d '' f; do
+            if [ -s "$RUNNER_TEMP/private-allow" ]; then
+              set +e
+              grep -v -P -e "$(cat "$RUNNER_TEMP/private-allow")" -- "$f" > "$RUNNER_TEMP/private-rest"
+              kept=$?
+              grep -q -P -e "$CTTIR_PRIVATE_TERMS" "$RUNNER_TEMP/private-rest"
+              found=$?
+              set -e
+              if [ "$kept" -gt 1 ] || [ "$found" -gt 1 ]; then
+                echo "::error::The private-term scan could not run."
+                exit 1
+              fi
+              [ "$found" -eq 0 ] && printf '%s\n' "$f" >> "$RUNNER_TEMP/private-hits.txt"
+            else
+              printf '%s\n' "$f" >> "$RUNNER_TEMP/private-hits.txt"
+            fi
+          done < "$RUNNER_TEMP/private-candidates"
           n=$(wc -l < "$RUNNER_TEMP/private-hits.txt")
           if [ "$n" -gt 0 ]; then
             echo "::error::$n file(s) contain private terms."
