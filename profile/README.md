@@ -362,8 +362,8 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 <tbody>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/harbouR"><strong>harbouR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889936"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889936.svg" /></a>&nbsp;⧗</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889936" title="Zenodo DOI: 10.5281/zenodo.21889936"><img alt="Zenodo DOI: 10.5281/zenodo.21889936" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.21889936.svg" /></a></td>
   <td width="302">Unofficial SeaTable REST API client for reading, writing and syncing data in R.</td>
 </tr>
 <tr>
