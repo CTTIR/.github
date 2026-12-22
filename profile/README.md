@@ -24,7 +24,7 @@ CTTIR develops open-source software, reproducible analysis pipelines, and educat
 
 > CTTIR R packages, grouped by theme, plus the externally maintained `lstparsR` companion.
 >
-> Public software and learning resources; repository visibility checked on 11 December 2026.
+> Repository visibility for public software and learning resources was checked on 21 December 2026.
 > Repository visibility does not establish a stable release, clinical validity or production readiness.
 >
 > **Status** &nbsp; ●●● published &nbsp;·&nbsp; ●●○ usable &nbsp;·&nbsp; ●○○ draft &nbsp;·&nbsp; ○○○ idea
@@ -69,7 +69,7 @@ cells
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/bloodspottR"><strong>bloodspottR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426406" title="Reserved DOI: 10.5281/zenodo.24426406"><img alt="Reserved DOI: 10.5281/zenodo.24426406" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426406.svg" /></a>&nbsp;⧗</td>
   <td width="302">Experimental histology burden measurements, traceable review and Shiny exploration.</td>
 </tr>
 <tr>
@@ -80,26 +80,26 @@ cells
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/cellspecR"><strong>cellspecR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Release-candidate tools for segmented-cell tables: import, validation and verified exchange.</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426370" title="Zenodo DOI: 10.5281/zenodo.24426370"><img alt="Zenodo DOI: 10.5281/zenodo.24426370" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426370.svg" /></a></td>
+  <td width="302">Import, validation and verified exchange of segmented-cell tables.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/gatekeepR"><strong>gatekeepR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
-  <td width="302">Release-candidate tools for marker thresholds, phenotyping and Shiny review.</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426372" title="Zenodo DOI: 10.5281/zenodo.24426372"><img alt="Zenodo DOI: 10.5281/zenodo.24426372" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426372.svg" /></a></td>
+  <td width="302">Marker thresholds, phenotyping and Shiny review.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/mssrscopR"><strong>mssrscopR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426376" title="Reserved DOI: 10.5281/zenodo.24426376"><img alt="Reserved DOI: 10.5281/zenodo.24426376" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426376.svg" /></a>&nbsp;⧗</td>
   <td width="302">Experimental single-frame MSSR structure maps; imaging benefits remain unverified.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/phenoscapR"><strong>phenoscapR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889952"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889952.svg" /></a>&nbsp;⧗</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889952" title="Zenodo DOI: 10.5281/zenodo.21889952"><img alt="Zenodo DOI: 10.5281/zenodo.21889952" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.21889952.svg" /></a></td>
   <td width="302">QC, phenotyping, spatial statistics and plots for multiplexed single-cell imaging.</td>
 </tr>
 <tr>
@@ -111,7 +111,7 @@ cells
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/phenoloom"><strong>phenoloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426401" title="Reserved DOI: 10.5281/zenodo.24426401"><img alt="Reserved DOI: 10.5281/zenodo.24426401" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426401.svg" /></a>&nbsp;⧗</td>
   <td width="302">Spatial biology suite: segmantR, cellspecR, gatekeepR and phenoscapR.</td>
 </tr>
 </tbody>
@@ -132,7 +132,7 @@ cells
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/fracimagR"><strong>fracimagR</strong></a></td>
   <td width="70" nowrap align="center">○○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522724" title="Reserved DOI: 10.5281/zenodo.25522724"><img alt="Reserved DOI: 10.5281/zenodo.25522724" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522724.svg" /></a>&nbsp;⧗</td>
   <td width="302">Fracture imaging: classifications as code, radiograph geometry, CT fragments, gaps, vertebral heights and healing.</td>
 </tr>
 <tr>
@@ -144,25 +144,25 @@ cells
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/sonographR"><strong>sonographR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522735" title="Reserved DOI: 10.5281/zenodo.25522735"><img alt="Reserved DOI: 10.5281/zenodo.25522735" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522735.svg" /></a>&nbsp;⧗</td>
   <td width="302">Ultrasound collection, calibrated DICOM measurements, Doppler analysis and spatial 3D reconstruction. <a href="https://cttir.github.io/sonographR/">Guides and examples</a>.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/tbimagR"><strong>tbimagR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522739" title="Reserved DOI: 10.5281/zenodo.25522739"><img alt="Reserved DOI: 10.5281/zenodo.25522739" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522739.svg" /></a>&nbsp;⧗</td>
   <td width="302">Brain injury CT/MRI measurements, scores, skull stripping and longitudinal registration.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/thoraximagR"><strong>thoraximagR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522742" title="Reserved DOI: 10.5281/zenodo.25522742"><img alt="Reserved DOI: 10.5281/zenodo.25522742" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522742.svg" /></a>&nbsp;⧗</td>
   <td width="302">Thoracic injury research: chest CT, lung aeration, injury volumes, rib patterns and scores.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/vascimagR"><strong>vascimagR</strong></a></td>
   <td width="70" nowrap align="center">○○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522744" title="Reserved DOI: 10.5281/zenodo.25522744"><img alt="Reserved DOI: 10.5281/zenodo.25522744" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522744.svg" /></a>&nbsp;⧗</td>
   <td width="302">Vascular injury imaging: CT angiography vessel measures, injury grades, extravasation and bleeding measures.</td>
 </tr>
 </tbody>
@@ -183,7 +183,7 @@ cells
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/gaitR"><strong>gaitR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522726" title="Reserved DOI: 10.5281/zenodo.25522726"><img alt="Reserved DOI: 10.5281/zenodo.25522726" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522726.svg" /></a>&nbsp;⧗</td>
   <td width="302">Experimental gait analysis: motion import, events, joint curves, forces and 3D views.</td>
 </tr>
 </tbody>
@@ -288,19 +288,19 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/hyperloom"><strong>hyperloom</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426398" title="Reserved DOI: 10.5281/zenodo.24426398"><img alt="Reserved DOI: 10.5281/zenodo.24426398" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426398.svg" /></a>&nbsp;⧗</td>
   <td width="302">Install and load nine imaging packages together. <a href="https://cttir.github.io/hyperloom/articles/hyperloom.html">Check versions and walk through a frame handoff</a>.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/hypervideoR"><strong>hypervideoR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522730" title="Reserved DOI: 10.5281/zenodo.25522730"><img alt="Reserved DOI: 10.5281/zenodo.25522730" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522730.svg" /></a>&nbsp;⧗</td>
   <td width="302">Inspect recorded hyperspectral sequences, time gaps and quality masks in R. <a href="https://cttir.github.io/website/projects/hsi-tissue-characterization/#replay-a-spectral-sequence-with-a-missing-frame">Worked example</a></td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/hypermodR"><strong>hypermodR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426396" title="Reserved DOI: 10.5281/zenodo.24426396"><img alt="Reserved DOI: 10.5281/zenodo.24426396" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426396.svg" /></a>&nbsp;⧗</td>
   <td width="302">Hyperspectral modelling, grouped evaluation and temporal reference models.</td>
 </tr>
 </tbody>
@@ -408,25 +408,25 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/inferguidR"><strong>inferguidR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426382" title="Reserved DOI: 10.5281/zenodo.24426382"><img alt="Reserved DOI: 10.5281/zenodo.24426382" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426382.svg" /></a>&nbsp;⧗</td>
   <td width="302">Guided inference, power and diagnostic-accuracy analysis with a Shiny workbench.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/infercalcR"><strong>infercalcR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426378" title="Reserved DOI: 10.5281/zenodo.24426378"><img alt="Reserved DOI: 10.5281/zenodo.24426378" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426378.svg" /></a>&nbsp;⧗</td>
   <td width="302">Statistical procedures, descriptive summaries and diagnostic calculations in R.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/infereportR"><strong>infereportR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426380" title="Reserved DOI: 10.5281/zenodo.24426380"><img alt="Reserved DOI: 10.5281/zenodo.24426380" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426380.svg" /></a>&nbsp;⧗</td>
   <td width="302">Tables, manuscript text and ggplot annotations from finalised statistical results.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/sorenR"><strong>sorenR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426360" title="Reserved DOI: 10.5281/zenodo.24426360"><img alt="Reserved DOI: 10.5281/zenodo.24426360" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426360.svg" /></a>&nbsp;⧗</td>
   <td width="302">Experimental self-organising representations with bounded updates.</td>
 </tr>
 </tbody>
@@ -447,13 +447,13 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/brainwritR"><strong>brainwritR</strong></a></td>
   <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426386" title="Reserved DOI: 10.5281/zenodo.24426386"><img alt="Reserved DOI: 10.5281/zenodo.24426386" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426386.svg" /></a>&nbsp;⧗</td>
   <td width="302">Development Shiny app for classroom brainwriting, with timed rounds and QR participation.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/delphyR"><strong>delphyR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522713" title="Reserved DOI: 10.5281/zenodo.25522713"><img alt="Reserved DOI: 10.5281/zenodo.25522713" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522713.svg" /></a>&nbsp;⧗</td>
   <td width="302">Development Delphi-study platform with R analysis, multilingual Shiny and PostgreSQL.</td>
 </tr>
 </tbody>
@@ -492,19 +492,19 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/cttiR"><strong>cttiR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426404" title="Reserved DOI: 10.5281/zenodo.24426404"><img alt="Reserved DOI: 10.5281/zenodo.24426404" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426404.svg" /></a>&nbsp;⧗</td>
   <td width="302">Development tools for research-project setup, workflow selection and analysis scaffolding.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/qupflowR"><strong>qupflowR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426390" title="Reserved DOI: 10.5281/zenodo.24426390"><img alt="Reserved DOI: 10.5281/zenodo.24426390" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426390.svg" /></a>&nbsp;⧗</td>
   <td width="302">Experimental QuPath protocol helpers; live bridge, app and workflow engine remain planned.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/revstudR"><strong>revstudR</strong></a></td>
   <td width="70" nowrap align="center">●○○</td>
-  <td width="280" nowrap align="center">—</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.25522732" title="Reserved DOI: 10.5281/zenodo.25522732"><img alt="Reserved DOI: 10.5281/zenodo.25522732" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.25522732.svg" /></a>&nbsp;⧗</td>
   <td width="302">R client and Shiny workbench for traceable evidence reviews and versioned decisions.</td>
 </tr>
 </tbody>
