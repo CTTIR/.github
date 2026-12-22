@@ -368,14 +368,14 @@ Review regions in [hyperannotatR](https://cttir.github.io/hyperannotatR/), segme
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/Clinical-Pharmacy-Saarland-University/lstparsR"><strong>lstparsR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center">-na-</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426411" title="Zenodo DOI: 10.5281/zenodo.24426411"><img alt="Zenodo DOI: 10.5281/zenodo.24426411" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426411.svg" /></a></td>
   <td width="302">NONMEM .lst parser for tidy THETA, OMEGA and SIGMA estimates in PK/PD analysis.</td>
 </tr>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/qviewparsR"><strong>qviewparsR</strong></a></td>
   <td width="70" nowrap align="center">●●●</td>
-  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21395352" title="Zenodo DOI: 10.5281/zenodo.21395352"><img alt="Zenodo DOI: 10.5281/zenodo.21395352" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21395352.svg" /></a><br /><a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR"><img alt="CRAN DOI: 10.32614/CRAN.package.qviewparsR" src="https://zenodo.org/badge/DOI/10.32614/CRAN.package.qviewparsR.svg" /></a></td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.24426420" title="Zenodo DOI: 10.5281/zenodo.24426420"><img alt="Zenodo DOI: 10.5281/zenodo.24426420" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.24426420.svg" /></a><br /><a href="https://doi.org/10.32614/CRAN.package.qviewparsR" title="CRAN DOI: 10.32614/CRAN.package.qviewparsR"><img alt="CRAN DOI: 10.32614/CRAN.package.qviewparsR" src="https://zenodo.org/badge/DOI/10.32614/CRAN.package.qviewparsR.svg" /></a></td>
   <td width="302">Pure-R parser for binary .Q-View files from chemiluminescent multiplex ELISA imaging.</td>
 </tr>
 </tbody>
@@ -540,9 +540,9 @@ remotes::install_github("CTTIR/<package>")
 <tbody>
 <tr>
   <td width="194" nowrap><a href="https://github.com/CTTIR/shinylaunchR"><strong>shinylaunchR</strong></a></td>
-  <td width="70" nowrap align="center">●●○</td>
-  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889984"><img alt="DOI" src="https://zenodo.org/badge/DOI/10.5281/zenodo.21889984.svg" /></a>&nbsp;⧗</td>
-  <td width="302">Launches package apps, Shiny sources and hosted URLs; 0.1.0 released, 0.2.0-rc.1 pending.</td>
+  <td width="70" nowrap align="center">●●●</td>
+  <td width="280" nowrap align="center"><a href="https://doi.org/10.5281/zenodo.21889984" title="Zenodo DOI: 10.5281/zenodo.21889984"><img alt="Zenodo DOI: 10.5281/zenodo.21889984" src="https://raw.githubusercontent.com/CTTIR/.github/main/assets/doi/zenodo.21889984.svg" /></a></td>
+  <td width="302">Launches package apps, Shiny sources and hosted URLs; 1.0.0 archived on Zenodo, installers unsigned.</td>
 </tr>
 </tbody>
 </table>
